@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-display: "Fraunces", ui-serif, Georgia, serif;
+
+    --bg: #f8f7f3;
+    --fg: #121316;
+    --muted: rgba(18, 19, 22, 0.62);
+    --panel: rgba(255, 255, 255, 0.72);
+    --panel-2: rgba(255, 255, 255, 0.92);
+    --shell: rgba(255, 255, 255, 0.54);
+    --line: rgba(18, 19, 22, 0.16);
+    --accent: #1a67ff;
+    --danger: #ff3d3d;
+    --danger-ink: #160606;
+    --danger-soft: rgba(255, 61, 61, 0.18);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .dark {
+    --bg: #07080c;
+    --fg: #f1f3f8;
+    --muted: rgba(241, 243, 248, 0.62);
+    --panel: rgba(17, 18, 24, 0.72);
+    --panel-2: rgba(17, 18, 24, 0.92);
+    --shell: rgba(17, 18, 24, 0.56);
+    --line: rgba(241, 243, 248, 0.14);
+    --accent: #51ffc0;
+    --danger: #ff3d3d;
+    --danger-ink: #fff2f2;
+    --danger-soft: rgba(255, 61, 61, 0.18);
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--fg);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
